@@ -1,6 +1,6 @@
 cask "pare" do
-  version "1.0.0-rc.2"
-  sha256 "16fd4211665ee89ab08f9b14736a13f7011d6a27181781e58ee769a155288645"
+  version "1.0.0-rc.3"
+  sha256 "40fb61cc5af7994a130d2676ce0eacd2ff9b921ecd536c238907c56358c0567f"
 
   url "https://github.com/yudgnahk/pare/releases/download/v#{version}/Pare-#{version}-adhoc.dmg"
   name "Pare"
